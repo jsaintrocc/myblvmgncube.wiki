@@ -24,6 +24,7 @@ compressed air
    5. Spray the rail with silicone lubricant and wipe off excess
    6. set aside to dry
    
+1. Now go back to the carriage
 1. Remove red seal with micro driver and philips bit PZ00
 1. Carefully remove wire retainers (Note ball bearings will now fall out)
    Note: there are 66 bearing per carriage 33 per side
